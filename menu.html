@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <meta name="google" content="notranslate">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="favicon.svg">
-<link rel="canonical" href="https://najd.sa/menu.html">
 <meta name="theme-color" content="#000000">
 <title>Menu · Najd · Riyadh</title>
 <meta name="description" content="Najd menu — heritage Najdi cuisine. Mezze, slow-cooked mandi, saleeg, charcoal grills, traditional desserts. All prices in SAR.">
@@ -17,7 +17,6 @@
 <meta property="og:title" content="Menu · Najd · Riyadh">
 <meta property="og:description" content="Heritage Najdi cuisine — mezze, mandi, saleeg, charcoal grills, traditional desserts.">
 <meta property="og:image" content="og-image.png">
-<meta property="og:url" content="https://najd.sa/menu.html">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ar_SA">
 <meta name="twitter:card" content="summary_large_image">
@@ -65,6 +64,17 @@
   #cartBackdrop.open{opacity:1;pointer-events:auto;}
   .cart-toast{position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%) translateY(20px);background:#0a0a0a;border:1px solid rgba(217,188,125,.4);padding:.65rem 1.25rem;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#d9bc7d;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;}
   .cart-toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+  a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;}
+  [dir="rtl"] a[href^="tel:"]{display:inline-block;}
+  @media (max-width: 640px){
+    .book{aspect-ratio:3/4;}
+    .book-page-face{padding:.9rem .7rem;}
+    .book-page-cat{font-size:1.25rem;}
+    .book-page-num{font-size:8px;letter-spacing:.18em;}
+    .book-page ul li{font-size:11px;gap:.35rem;padding:.35rem 0;line-height:1.25;}
+    .book-page ul li .px{font-size:10px;letter-spacing:0;}
+    .book-page-cta{font-size:8px;letter-spacing:.18em;}
+  }
 </style>
 </head>
 <body class="overflow-x-hidden">
@@ -136,7 +146,7 @@
         <div class="flex items-end gap-2 mb-2">
           <h3 class="text-base tracking-[0.2em] uppercase">Sambousek Diriyah</h3>
           <span class="flex-1 dotted"></span>
-          <span class="gold-text text-base">48</span>
+          <span class="gold-text text-base">62</span>
         </div>
         <p class="text-[16px] text-white/60 leading-relaxed">Hand-folded pastries, spiced lamb, pomegranate molasses, smoked yogurt.</p>
         <p class="allergen">⚠ Contains: Gluten · Dairy</p>
@@ -149,7 +159,7 @@
         <div class="flex items-end gap-2 mb-2">
           <h3 class="text-base tracking-[0.2em] uppercase">Mutabbaq Royale</h3>
           <span class="flex-1 dotted"></span>
-          <span class="gold-text text-base">55</span>
+          <span class="gold-text text-base">98</span>
         </div>
         <p class="text-[16px] text-white/60 leading-relaxed">Hejazi layered pastry, slow-cooked lamb, leek, smoked egg yolk.</p>
         <p class="allergen">⚠ Contains: Gluten · Eggs</p>
@@ -226,7 +236,7 @@
         <div class="flex items-end gap-2 mb-2">
           <h3 class="text-base tracking-[0.2em] uppercase">Mandi Royale</h3>
           <span class="flex-1 dotted"></span>
-          <span class="gold-text text-base">145</span>
+          <span class="gold-text text-base">185</span>
         </div>
         <p class="text-[16px] text-white/60 leading-relaxed">Twelve-hour underground-roasted lamb, saffron basmati, charred tomato relish.</p>
       </div>
@@ -238,7 +248,7 @@
         <div class="flex items-end gap-2 mb-2">
           <h3 class="text-base tracking-[0.2em] uppercase">Saleeg Royale</h3>
           <span class="flex-1 dotted"></span>
-          <span class="gold-text text-base">95</span>
+          <span class="gold-text text-base">128</span>
         </div>
         <p class="text-[16px] text-white/60 leading-relaxed">Hejazi creamed rice, slow-poached chicken, brown butter, cardamom oil.</p>
         <p class="allergen">⚠ Contains: Dairy</p>
@@ -251,7 +261,7 @@
         <div class="flex items-end gap-2 mb-2">
           <h3 class="text-base tracking-[0.2em] uppercase">Jareesh Najdi</h3>
           <span class="flex-1 dotted"></span>
-          <span class="gold-text text-base">78</span>
+          <span class="gold-text text-base">115</span>
         </div>
         <p class="text-[16px] text-white/60 leading-relaxed">Cracked wheat, smoked lamb shoulder, caramelized onion, ghee.</p>
         <p class="allergen">⚠ Contains: Gluten · Dairy</p>
@@ -284,7 +294,7 @@
         <div class="flex items-end gap-2 mb-2">
           <h3 class="text-base tracking-[0.2em] uppercase">Mishwi Najdi</h3>
           <span class="flex-1 dotted"></span>
-          <span class="gold-text text-base">110</span>
+          <span class="gold-text text-base">155</span>
         </div>
         <p class="text-[16px] text-white/60 leading-relaxed">Open-flame skewers — kibdah, kofta, lamb chops — date-tamarind glaze.</p>
       </div>
@@ -484,7 +494,7 @@
 </main>
 
 <footer class="px-6 md:px-16 py-10 border-t border-white/10 text-xs text-white/40 flex flex-col md:flex-row justify-between items-center gap-4">
-  <p>© 2026 Najd. All Rights Reserved.</p>
+  <div><p>© 2026 Najd.</p><p class="mt-1 text-white/60 max-w-md">Concept project: Najd is a fictional restaurant made for a portfolio. No bookings, orders or payments are taken.</p></div>
   <a href="index.html" translate="no" class="notranslate serif italic text-base gold-text">Najd</a>
   <p>Riyadh · KSA</p>
 </footer>
@@ -510,7 +520,7 @@
     </form>
     <div class="mt-4 pt-4 border-t border-white/10 text-center">
       <p class="text-[10px] tracking-[0.2em] uppercase text-white/50 mb-1">Or book by phone</p>
-      <a href="tel:+966556323751" class="serif italic text-base gold-text">+966 55 632 3751</a>
+      <a href="tel:+966500000000" class="serif italic text-base gold-text">+966 50 000 0000</a>
     </div>
   </div>
 </div>
@@ -518,6 +528,10 @@
 <script src="cart.js"></script>
 <script>
   const TR = {
+    "Concept project: Najd is a fictional restaurant made for a portfolio. No bookings, orders or payments are taken.": "مشروع تجريبي: نجد مطعم خيالي صُمم لمعرض أعمال. لا تُستقبل حجوزات أو طلبات أو مدفوعات.",
+    "Sample reviews for this concept": "آراء توضيحية لهذا المشروع التجريبي",
+    "Demo checkout. No payment is processed.": "دفع تجريبي. لا تتم أي عملية دفع.",
+    "© 2026 Najd.": "© ٢٠٢٦ نجد.",
     "Back": "رجوع",
     "Reservation": "احجز طاولة",
     "العربية": "EN",
@@ -689,34 +703,9 @@
     if (e.target === reserveModal) closeReserve();
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeReserve(); });
-  const RESERVATION_ENDPOINT = 'https://api.web3forms.com/submit';
-  const WEB3FORMS_KEY = '0c89812e-adc1-46e0-a390-22e8a2a5a2d9';
-  document.getElementById('reserveForm').addEventListener('submit', async e => {
+  document.getElementById('reserveForm').addEventListener('submit', e => {
     e.preventDefault();
-    const f = e.target;
-    const submitBtn = f.querySelector('button[type="submit"]');
-    const original = submitBtn.innerHTML;
-    submitBtn.disabled = true;
-    submitBtn.innerHTML = 'Sending...';
-    try {
-      const res = await fetch(RESERVATION_ENDPOINT, {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-        body: JSON.stringify({
-          access_key: WEB3FORMS_KEY,
-          subject: 'New Najd Reservation Request',
-          from_name: 'Najd Website',
-          name: f.elements['name'].value, email: f.elements['email'].value, phone: f.elements['phone'].value,
-          date: f.elements['date'].value, time: f.elements['time'].value, guests: f.elements['guests'].value, notes: f.elements['notes'].value || ''
-        })
-      });
-      if (!res.ok) throw new Error('Request failed');
-      f.innerHTML = '<div class="col-span-2 text-center py-8"><p class="serif italic text-2xl gold-text mb-3">Thank you.</p><p class="text-sm text-white/70">Your request is received. We\'ll call to confirm shortly.</p></div>';
-    } catch (err) {
-      submitBtn.disabled = false;
-      submitBtn.innerHTML = original;
-      alert('Could not send. Please call +966 55 632 3751.');
-    }
+    e.target.innerHTML = '<div class="col-span-2 text-center py-8"><p class="serif italic text-2xl gold-text mb-3">Thank you.</p><p class="text-sm text-white/70">This is a concept site, so nothing was sent.</p></div>';
   });
 
   const links = document.querySelectorAll('.cat-link');

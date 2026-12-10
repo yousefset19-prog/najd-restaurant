@@ -3,44 +3,18 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex">
 <meta name="google" content="notranslate">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="favicon.svg">
-<link rel="canonical" href="https://najd.sa/">
 <meta name="theme-color" content="#000000">
 <title>Najd · Modern Saudi Heritage Dining · Riyadh</title>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Restaurant",
-  "name": "Najd",
-  "image": "https://najd.sa/og-image.png",
-  "url": "https://najd.sa/",
-  "telephone": "+966556323751",
-  "email": "hello@najd.sa",
-  "priceRange": "$$$",
-  "servesCuisine": ["Saudi", "Najdi", "Middle Eastern"],
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Nawaf Square, 3634 Anas Ibn Malik Road, Al Malqa",
-    "addressLocality": "Riyadh",
-    "addressCountry": "SA"
-  },
-  "menu": "https://najd.sa/menu.html",
-  "acceptsReservations": "True",
-  "sameAs": [
-    "https://instagram.com/iiUniit",
-    "https://facebook.com/najd.sa"
-  ]
-}
-</script>
 <meta name="description" content="Najd — modern Saudi heritage dining in Riyadh. Slow-cooked mandi, charcoal grills, Najdi classics reimagined. Reservations available.">
 <meta name="keywords" content="Najd restaurant, Saudi cuisine Riyadh, Najdi food, mandi Riyadh, fine dining Riyadh, heritage Saudi dining">
 <meta property="og:type" content="restaurant">
 <meta property="og:title" content="Najd · Modern Saudi Heritage Dining · Riyadh">
 <meta property="og:description" content="Modern Saudi heritage dining in Riyadh. Slow-cooked mandi, charcoal grills, Najdi classics reimagined.">
 <meta property="og:image" content="og-image.png">
-<meta property="og:url" content="https://najd.sa/">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ar_SA">
 <meta name="twitter:card" content="summary_large_image">
@@ -228,16 +202,6 @@
   #cartBackdrop.open{opacity:1;pointer-events:auto;}
 
   /* chat widget */
-  #chatBubble{position:fixed;bottom:3.5rem;right:1.5rem;z-index:80;width:56px;height:56px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 24px rgba(200,152,43,.4);transition:transform .2s,box-shadow .2s;}
-  #chatBubble:hover{transform:scale(1.08);box-shadow:0 6px 32px rgba(200,152,43,.55);}
-  #chatBubble svg{width:24px;height:24px;fill:#000;}
-  #chatPanel{position:fixed;bottom:5rem;right:1.5rem;z-index:80;width:min(360px,calc(100vw - 3rem));height:min(500px,calc(100vh - 8rem));background:#0a0a0a;border:1px solid rgba(200,152,43,.25);border-radius:16px;display:flex;flex-direction:column;overflow:hidden;transform:scale(.92) translateY(12px);opacity:0;pointer-events:none;transition:transform .25s cubic-bezier(.22,.61,.36,1),opacity .25s;}
-  #chatPanel.open{transform:none;opacity:1;pointer-events:auto;}
-  #chatPanelHeader{padding:1rem 1.25rem;border-bottom:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:center;flex-shrink:0;}
-  #chatMessages{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.75rem;scroll-behavior:smooth;}
-  #chatMessages::-webkit-scrollbar{width:3px;}
-  #chatMessages::-webkit-scrollbar-track{background:transparent;}
-  #chatMessages::-webkit-scrollbar-thumb{background:rgba(200,152,43,.3);border-radius:2px;}
   .chat-msg{max-width:82%;padding:.65rem 1rem;border-radius:12px;font-size:.8rem;line-height:1.5;}
   .chat-msg.bot{background:rgba(255,255,255,.06);color:#e8e8e8;align-self:flex-start;border-bottom-left-radius:4px;}
   .chat-msg.user{background:linear-gradient(135deg,#c8982b,#fbe291);color:#000;align-self:flex-end;border-bottom-right-radius:4px;font-weight:500;}
@@ -248,14 +212,6 @@
   .chat-typing span:nth-child(2){animation-delay:.2s;}
   .chat-typing span:nth-child(3){animation-delay:.4s;}
   @keyframes typingDot{0%,60%,100%{opacity:.2;}30%{opacity:1;}}
-  #chatInputArea{padding:.75rem 1rem;border-top:1px solid rgba(255,255,255,.08);display:flex;gap:.5rem;align-items:flex-end;flex-shrink:0;}
-  #chatInput{flex:1;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:.5rem .75rem;font-size:.8rem;color:#fff;outline:none;font-family:inherit;resize:none;max-height:80px;line-height:1.4;}
-  #chatInput:focus{border-color:rgba(200,152,43,.5);}
-  #chatInput::placeholder{color:rgba(255,255,255,.3);}
-  #chatSend{width:36px;height:36px;border-radius:8px;background:linear-gradient(135deg,#c8982b,#fbe291);display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;transition:opacity .2s;border:none;}
-  #chatSend:hover{opacity:.85;}
-  #chatSend:disabled{opacity:.4;cursor:default;}
-  #chatSend svg{width:16px;height:16px;fill:#000;}
 
   /* signature dish & chef's selection add-to-cart button */
   .sig-add-btn{display:block;width:100%;text-align:center;padding:.45rem;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#d9bc7d;border:1px solid rgba(217,188,125,.4);background:transparent;cursor:pointer;transition:background .25s,color .25s,border-color .25s;margin-top:.625rem;}
@@ -264,6 +220,24 @@
   .offer-badge{display:inline-flex;align-items:center;padding:.15rem .45rem;font-size:8px;letter-spacing:.18em;text-transform:uppercase;background:#d9bc7d;color:#000;font-weight:700;vertical-align:middle;margin-left:.5rem;}
   .dish-row.has-offer{border-color:rgba(217,188,125,.3);box-shadow:0 0 0 1px rgba(217,188,125,.1);}
   .price-was{font-size:12px;text-decoration:line-through;color:rgba(255,255,255,.3);margin-right:.35rem;}
+  a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;}
+  [dir="rtl"] a[href^="tel:"]{display:inline-block;}
+  @media (max-width: 640px){
+    .book{aspect-ratio:3/4;}
+    .book-page-face{padding:.9rem .7rem;}
+    .book-page-cat{font-size:1.25rem;}
+    .book-page-num{font-size:8px;letter-spacing:.18em;}
+    .book-page ul li{font-size:11px;gap:.35rem;padding:.35rem 0;line-height:1.25;}
+    .book-page ul li .px{font-size:10px;letter-spacing:0;}
+    .book-page-cta{font-size:8px;letter-spacing:.18em;}
+  }
+  .book-page ul li > span:first-child{text-align:start;}
+  @media (max-width: 640px){
+    .book-stage{padding-bottom:3.5rem;}
+    .book-nav.prev,.book-nav.next{top:auto;bottom:0;transform:none;}
+    .book-nav.prev{left:calc(50% - 56px);right:auto;}
+    .book-nav.next{right:calc(50% - 56px);left:auto;}
+  }
 </style>
 </head>
 <body class="overflow-x-hidden">
@@ -345,7 +319,7 @@
     </form>
     <div class="mt-4 pt-4 border-t border-white/10 text-center">
       <p class="text-[10px] tracking-[0.2em] uppercase text-white/50 mb-1">Or book by phone</p>
-      <a href="tel:+966556323751" class="serif italic text-base gold-text">+966 55 632 3751</a>
+      <a href="tel:+966500000000" class="serif italic text-base gold-text">+966 50 000 0000</a>
     </div>
   </div>
 </div>
@@ -375,7 +349,7 @@
         Al Malqa, Riyadh 13524<br>
         Saudi Arabia
       </p>
-      <a href="tel:+966556323751" class="block text-sm text-white/90 mt-3 hover:gold-text transition">+966 55 632 3751</a>
+      <a href="tel:+966500000000" class="block text-sm text-white/90 mt-3 hover:gold-text transition">+966 50 000 0000</a>
       <a href="https://www.google.com/maps/search/?api=1&query=Nawaf+Square+3634+Anas+Ibn+Malik+Road+Al+Malqa+Riyadh" target="_blank" rel="noopener" class="inline-block mt-5 text-xs tracking-[0.25em] uppercase gold-text">Get Directions ↗</a>
     </div>
     <div class="min-w-0">
@@ -412,8 +386,8 @@
               <div class="text-center px-2">
                 <h4 class="book-page-cat mb-4">Starters</h4>
                 <ul>
-                  <li><span>Sambousek Diriyah</span><span class="px">48</span></li>
-                  <li><span>Mutabbaq Royale</span><span class="px">55</span></li>
+                  <li><span>Sambousek Diriyah</span><span class="px">62</span></li>
+                  <li><span>Mutabbaq Royale</span><span class="px">98</span></li>
                   <li><span>Jareesh Bites</span><span class="px">42</span></li>
                   <li><span>Heritage Dates Platter</span><span class="px">35</span></li>
                 </ul>
@@ -648,6 +622,7 @@
   <div class="text-center mb-16">
     <p class="text-xs tracking-[0.25em] uppercase gold-text mb-3">Review</p>
     <h2 class="serif italic text-4xl md:text-5xl">What Guests Say</h2>
+    <p class="text-xs text-white/50 mt-4">Sample reviews for this concept</p>
   </div>
   <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
     <article class="reveal bg-white/[0.03] border border-white/10 rounded-sm p-8 text-center hover:border-white/20 transition">
@@ -705,21 +680,14 @@
     <div>
       <h5 class="text-xs tracking-[0.25em] uppercase text-white/50 mb-5">Contact</h5>
       <ul class="space-y-3 text-white/80">
-        <li><a href="tel:+966556323751" class="hover:gold-text transition">+966 55 632 3751</a></li>
-        <li><a href="mailto:hello@najd.sa" class="hover:gold-text transition">hello@najd.sa</a></li>
+        <li><a href="tel:+966500000000" class="hover:gold-text transition">+966 50 000 0000</a></li>
+        <li><a href="mailto:hello@najd.example" class="hover:gold-text transition">hello@najd.example</a></li>
         <li><a href="https://www.google.com/maps/search/?api=1&query=Nawaf+Square+3634+Anas+Ibn+Malik+Road+Al+Malqa+Riyadh" target="_blank" rel="noopener" class="hover:gold-text transition">Directions ↗</a></li>
-      </ul>
-    </div>
-    <div>
-      <h5 class="text-xs tracking-[0.25em] uppercase text-white/50 mb-5">Social</h5>
-      <ul class="space-y-3 text-white/80">
-        <li><a href="https://instagram.com/iiUniit" target="_blank" rel="noopener" class="hover:gold-text transition">Instagram ↗</a></li>
-        <li><a href="https://facebook.com/najd.sa" target="_blank" rel="noopener" class="hover:gold-text transition">Facebook ↗</a></li>
       </ul>
     </div>
   </div>
   <div class="flex flex-col md:flex-row justify-between items-center gap-4 pt-6 border-t border-white/10 text-xs text-white/40">
-    <p>© 2026 Najd. All Rights Reserved.</p>
+    <div><p>© 2026 Najd.</p><p class="mt-1 text-white/60 max-w-md">Concept project: Najd is a fictional restaurant made for a portfolio. No bookings, orders or payments are taken.</p></div>
     <p class="serif italic text-base gold-text notranslate" translate="no">Najd</p>
     <p>Riyadh · KSA</p>
   </div>
@@ -730,6 +698,10 @@
 <script>
   // i18n
   const TR = {
+    "Concept project: Najd is a fictional restaurant made for a portfolio. No bookings, orders or payments are taken.": "مشروع تجريبي: نجد مطعم خيالي صُمم لمعرض أعمال. لا تُستقبل حجوزات أو طلبات أو مدفوعات.",
+    "Sample reviews for this concept": "آراء توضيحية لهذا المشروع التجريبي",
+    "Demo checkout. No payment is processed.": "دفع تجريبي. لا تتم أي عملية دفع.",
+    "© 2026 Najd.": "© ٢٠٢٦ نجد.",
     "Explore": "استكشف",
     "Reservation": "احجز طاولة",
     "Modern Najdi Heritage": "تراث نجدي عصري",
@@ -971,34 +943,9 @@
   document.querySelectorAll('[data-reserve]').forEach(b => b.addEventListener('click', openReserve));
   document.getElementById('reserveClose').addEventListener('click', closeReserve);
   modal.addEventListener('click', e => { if (e.target === modal) closeReserve(); });
-  const RESERVATION_ENDPOINT = 'https://api.web3forms.com/submit';
-  const WEB3FORMS_KEY = '0c89812e-adc1-46e0-a390-22e8a2a5a2d9';
-  document.getElementById('reserveForm').addEventListener('submit', async e => {
+  document.getElementById('reserveForm').addEventListener('submit', e => {
     e.preventDefault();
-    const f = e.target;
-    const submitBtn = f.querySelector('button[type="submit"]');
-    const original = submitBtn.innerHTML;
-    submitBtn.disabled = true;
-    submitBtn.innerHTML = 'Sending...';
-    try {
-      const res = await fetch(RESERVATION_ENDPOINT, {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-        body: JSON.stringify({
-          access_key: WEB3FORMS_KEY,
-          subject: 'New Najd Reservation Request',
-          from_name: 'Najd Website',
-          name: f.elements['name'].value, email: f.elements['email'].value, phone: f.elements['phone'].value,
-          date: f.elements['date'].value, time: f.elements['time'].value, guests: f.elements['guests'].value, notes: f.elements['notes'].value || ''
-        })
-      });
-      if (!res.ok) throw new Error('Request failed');
-      f.innerHTML = '<div class="col-span-2 text-center py-8"><p class="serif italic text-2xl gold-text mb-3">Thank you.</p><p class="text-sm text-white/70">Your request is received. We\'ll call to confirm shortly.</p></div>';
-    } catch (err) {
-      submitBtn.disabled = false;
-      submitBtn.innerHTML = original;
-      alert('Could not send. Please call +966 55 632 3751.');
-    }
+    e.target.innerHTML = '<div class="col-span-2 text-center py-8"><p class="serif italic text-2xl gold-text mb-3">Thank you.</p><p class="text-sm text-white/70">This is a concept site, so nothing was sent.</p></div>';
   });
 
   // smooth anchor scroll via Lenis
@@ -1055,114 +1002,7 @@
   });
 </script>
 
-<div id="chatBubble" aria-label="Chat with Najd">
-  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
-</div>
-<div id="chatPanel">
-  <div id="chatPanelHeader">
-    <div>
-      <p class="text-xs tracking-[0.2em] uppercase gold-text">AI Assistant</p>
-      <p class="serif italic text-lg mt-0.5">Najd</p>
-    </div>
-    <button id="chatClose" style="background:none;border:none;color:rgba(255,255,255,.5);font-size:1.5rem;line-height:1;cursor:pointer;">×</button>
-  </div>
-  <div id="chatMessages">
-    <div class="chat-msg bot" id="chatGreeting">Welcome to Najd. How can I help you today?</div>
-  </div>
-  <div id="chatInputArea">
-    <textarea id="chatInput" rows="1" placeholder="Ask about our menu, hours, or reservations…"></textarea>
-    <button id="chatSend">
-      <svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
-    </button>
-  </div>
-</div>
 
-<script>
-(function(){
-  const bubble = document.getElementById('chatBubble');
-  const panel = document.getElementById('chatPanel');
-  const closeBtn = document.getElementById('chatClose');
-  const messagesEl = document.getElementById('chatMessages');
-  const inputEl = document.getElementById('chatInput');
-  const sendBtn = document.getElementById('chatSend');
-  const greeting = document.getElementById('chatGreeting');
-
-  const GREETINGS = {
-    en: 'Welcome to Najd. How can I help you today?',
-    ar: 'أهلاً بك في نجد. كيف أستطيع مساعدتك؟'
-  };
-  const PLACEHOLDERS = {
-    en: 'Ask about our menu, hours, or reservations…',
-    ar: 'اسألنا عن القائمة، المواعيد، أو الحجز…'
-  };
-
-  function syncLang(){
-    const lang = document.documentElement.lang === 'ar' ? 'ar' : 'en';
-    greeting.textContent = GREETINGS[lang];
-    inputEl.placeholder = PLACEHOLDERS[lang];
-  }
-  new MutationObserver(syncLang).observe(document.documentElement, {attributes:true, attributeFilter:['lang']});
-
-  bubble.addEventListener('click', () => panel.classList.toggle('open'));
-  closeBtn.addEventListener('click', () => panel.classList.remove('open'));
-
-  const history = [];
-
-  function addMsg(text, role){
-    const div = document.createElement('div');
-    div.className = 'chat-msg ' + role;
-    div.textContent = text;
-    messagesEl.appendChild(div);
-    messagesEl.scrollTop = messagesEl.scrollHeight;
-  }
-
-  function showTyping(){
-    const div = document.createElement('div');
-    div.className = 'chat-typing';
-    div.innerHTML = '<span></span><span></span><span></span>';
-    messagesEl.appendChild(div);
-    messagesEl.scrollTop = messagesEl.scrollHeight;
-    return div;
-  }
-
-  async function send(){
-    const text = inputEl.value.trim();
-    if (!text || sendBtn.disabled) return;
-    inputEl.value = '';
-    inputEl.style.height = 'auto';
-    addMsg(text, 'user');
-    history.push({role:'user', content:text});
-    const typing = showTyping();
-    sendBtn.disabled = true;
-    try {
-      const res = await fetch('http://localhost:5000/chat', {
-        method:'POST',
-        headers:{'Content-Type':'application/json'},
-        body:JSON.stringify({messages:history})
-      });
-      const data = await res.json();
-      typing.remove();
-      const reply = data.reply || 'Sorry, something went wrong. Please call +966 55 632 3751.';
-      addMsg(reply, 'bot');
-      history.push({role:'assistant', content:reply});
-    } catch {
-      typing.remove();
-      addMsg('Connection error. Please call +966 55 632 3751.', 'bot');
-    } finally {
-      sendBtn.disabled = false;
-    }
-  }
-
-  sendBtn.addEventListener('click', send);
-  inputEl.addEventListener('keydown', e => {
-    if (e.key === 'Enter' && !e.shiftKey){ e.preventDefault(); send(); }
-  });
-  inputEl.addEventListener('input', function(){
-    this.style.height = 'auto';
-    this.style.height = Math.min(this.scrollHeight, 80) + 'px';
-  });
-})();
-</script>
 <script>
 (function(){
   var drawer = document.getElementById('cartDrawer');

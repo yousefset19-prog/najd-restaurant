@@ -1,6 +1,10 @@
 (function(){
   const KEY = 'najdCart';
   const TR = {
+    "Concept project: Najd is a fictional restaurant made for a portfolio. No bookings, orders or payments are taken.": "مشروع تجريبي: نجد مطعم خيالي صُمم لمعرض أعمال. لا تُستقبل حجوزات أو طلبات أو مدفوعات.",
+    "Sample reviews for this concept": "آراء توضيحية لهذا المشروع التجريبي",
+    "Demo checkout. No payment is processed.": "دفع تجريبي. لا تتم أي عملية دفع.",
+    "© 2026 Najd.": "© ٢٠٢٦ نجد.",
     "Cart": "السلة",
     "Your Cart": "سلتك",
     "Your Order": "طلبك",
